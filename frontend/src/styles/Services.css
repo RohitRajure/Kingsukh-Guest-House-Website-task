@@ -1,0 +1,98 @@
+.services-section {
+  padding: 2rem 0;
+}
+
+.about-heading {
+  letter-spacing: 2px;
+  color: #2c3e50;
+}
+
+.top-row {
+  margin-bottom: 96px; /* 1 inch gap */
+}
+
+/* --- Adjust column gap --- */
+.top-row .col-md-7 {
+  padding-right: 40px;
+}
+.top-row .col-md-5 {
+  padding-left: 40px;
+}
+
+.service-content {
+  color: #2f2f2f;
+}
+
+/* --- Services Icons & Text --- */
+.service-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 20px; /* icon and heading ke beech gap */
+}
+
+.service-item h4 {
+  margin: 0;
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+
+.icon {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0d6efd;
+  transition: all 0.3s ease;
+}
+
+.bordered-circle {
+  width: 50px;
+  height: 50px;
+  border: 2px solid #0d6efd;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.bordered-circle.filled {
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+.icon:hover {
+  transform: scale(1.2);
+  color: #0056b3;
+}
+
+/* --- Stats Row --- */
+.stats-row {
+  background-color: rgba(0, 0, 0, 0.1); /* हल्का black background */
+  padding: 2rem 0;
+  border-radius: 12px;
+}
+
+.stats-row h1 {
+  font-size: 3rem;
+}
+
+.stats-row p {
+  color: #000; /* now text is black */
+  font-weight: 500;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .service-content {
+    margin-top: 2rem;
+    text-align: center;
+  }
+
+  .service-item {
+    justify-content: center;
+  }
+
+  .top-row .col-md-7,
+  .top-row .col-md-5 {
+    padding: 0;
+  }
+}
